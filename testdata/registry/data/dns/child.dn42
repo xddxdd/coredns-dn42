@@ -1,0 +1,6 @@
+domain:             child.dn42
+nserver:            ns.child.dn42 172.20.0.1
+nserver:            ns.child.dn42 172.20.0.1
+nserver:            ns.child.dn42 fd00::1
+nserver:            ns.external.example 192.0.2.53
+ds-rdata:           12345 13 2 ABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABAB

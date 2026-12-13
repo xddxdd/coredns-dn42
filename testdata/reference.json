@@ -1,0 +1,3930 @@
+{
+  "tcp . NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": ".",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Ns": null,
+    "Extra": null
+  },
+  "tcp . SOA": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": ".",
+        "Qtype": 6,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 0.0.0.0.0.0.0.0.0.0.0.d.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.0.0.0.0.0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 0.0.0.0.0.0.0.0.0.0.0.e.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "0.0.0.0.0.0.0.0.0.0.0.e.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 0.0.0.0.0.0.d.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 0.0.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "0.0.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 0.1.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.1.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "0.1.21.172.in-addr.arpa.",
+          "Rrtype": 5,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 30
+        },
+        "Target": "0.0/31.1.21.172.in-addr.arpa."
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0/31.1.21.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 0.20.172.in-addr.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.20.172.in-addr.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0.20.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 48
+        },
+        "Txt": [
+          "4242420001 | fd00::/32 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.e.f.origin6.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.e.f.origin6.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.d.f.origin6.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.d.f.origin6.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.d.f.origin6.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 67
+        },
+        "Txt": [
+          "4242420002, 4242420003 | fd00:0:1000::/36 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.0.0.0.0.0.d.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 22
+        },
+        "Ns": "ns.nested.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.20.172.ipv4.registry-sync.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.20.172.ipv4.registry-sync.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.20.172.ipv4.registry-sync.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.20.172.origin.asn.example. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.20.172.origin.asn.example.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.20.172.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.20.172.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.20.172.origin.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 64
+        },
+        "Txt": [
+          "4242420002, 4242420003 | 172.20.0.0/25 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.0.21.172.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.21.172.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.21.172.origin.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Txt": [
+          "4242420001 | 172.21.0.0/17 | ZZ | DN42 | 1970-01-01"
+        ]
+      },
+      {
+        "Hdr": {
+          "Name": "1.0.21.172.origin.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Txt": [
+          "4242420002 | 172.21.0.0/18 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.1.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.1.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.1.21.172.in-addr.arpa.",
+          "Rrtype": 5,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 30
+        },
+        "Target": "1.0/31.1.21.172.in-addr.arpa."
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0/31.1.21.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 1.2.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.2.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "1.2.21.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 127.0.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "127.0.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 129.0.20.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "129.0.20.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0.20.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 200.0.20.172.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "200.0.20.172.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 3.2.1.tel.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "3.2.1.tel.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 4.3.2.1.tel.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "4.3.2.1.tel.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "4.3.2.1.tel.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 4.3.2.1.tel.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "4.3.2.1.tel.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "4.3.2.1.tel.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 9.0.192.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "9.0.192.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 9.0.192.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "9.0.192.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp 9.tel.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "9.tel.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp AS4242420001.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "AS4242420001.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "as4242420001.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 63
+        },
+        "Txt": [
+          "4242420001 | ZZ | DN42 | 1970-01-01 | Test \\\"quoted\\\" __ network"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp AS9.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "AS9.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp a.1.0.0.0.0.0.0.d.f.ip6.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "a.1.0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 22
+        },
+        "Ns": "ns.nested.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp as4242420001.asn.example. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "as4242420001.asn.example.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp child.dn42. DS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "child.dn42.",
+        "Qtype": 43,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 43,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 36
+        },
+        "KeyTag": 12345,
+        "Algorithm": 13,
+        "DigestType": 2,
+        "Digest": "abababababababababababababababababababababababababababababababab"
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp child.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "child.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  },
+  "tcp dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp missing.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "missing.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp nested.child.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "nested.child.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  },
+  "tcp ns.child.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "ns.child.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  },
+  "tcp ns.shared.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "ns.shared.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "ns.shared.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.3"
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp shared.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "shared.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp static.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "static.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "static.dn42.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 7
+        },
+        "Txt": [
+          "static"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "tcp unsigned.dn42. DS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "unsigned.dn42.",
+        "Qtype": 43,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "tcp unsigned.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "unsigned.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "unsigned.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 18
+        },
+        "Ns": "ns.unsigned.dn42."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.unsigned.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.4"
+      }
+    ]
+  },
+  "tcp www.child.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "www.child.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  },
+  "udp . NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": ".",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Ns": null,
+    "Extra": null
+  },
+  "udp . SOA": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": ".",
+        "Qtype": 6,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 0.0.0.0.0.0.0.0.0.0.0.d.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.0.0.0.0.0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 0.0.0.0.0.0.0.0.0.0.0.e.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "0.0.0.0.0.0.0.0.0.0.0.e.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 0.0.0.0.0.0.d.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 0.0.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "0.0.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 0.1.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.1.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "0.1.21.172.in-addr.arpa.",
+          "Rrtype": 5,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 30
+        },
+        "Target": "0.0/31.1.21.172.in-addr.arpa."
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0/31.1.21.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 0.20.172.in-addr.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "0.20.172.in-addr.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0.20.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.origin6.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 48
+        },
+        "Txt": [
+          "4242420001 | fd00::/32 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.e.f.origin6.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.e.f.origin6.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.d.f.origin6.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.d.f.origin6.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1.0.0.0.0.0.0.d.f.origin6.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 67
+        },
+        "Txt": [
+          "4242420002, 4242420003 | fd00:0:1000::/36 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.0.0.0.0.0.d.f.ip6.arpa. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 22
+        },
+        "Ns": "ns.nested.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.20.172.ipv4.registry-sync.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.20.172.ipv4.registry-sync.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.20.172.ipv4.registry-sync.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.20.172.origin.asn.example. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.20.172.origin.asn.example.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.20.172.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.20.172.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.20.172.origin.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 64
+        },
+        "Txt": [
+          "4242420002, 4242420003 | 172.20.0.0/25 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.0.21.172.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.0.21.172.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.0.21.172.origin.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Txt": [
+          "4242420001 | 172.21.0.0/17 | ZZ | DN42 | 1970-01-01"
+        ]
+      },
+      {
+        "Hdr": {
+          "Name": "1.0.21.172.origin.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Txt": [
+          "4242420002 | 172.21.0.0/18 | ZZ | DN42 | 1970-01-01"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.1.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.1.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "1.1.21.172.in-addr.arpa.",
+          "Rrtype": 5,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 30
+        },
+        "Target": "1.0/31.1.21.172.in-addr.arpa."
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0/31.1.21.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 1.2.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "1.2.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "1.2.21.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 127.0.21.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "127.0.21.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 129.0.20.172.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "129.0.20.172.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "0.20.172.in-addr.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 200.0.20.172.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "200.0.20.172.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 3.2.1.tel.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "3.2.1.tel.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 4.3.2.1.tel.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "4.3.2.1.tel.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "4.3.2.1.tel.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 4.3.2.1.tel.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "4.3.2.1.tel.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "4.3.2.1.tel.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp 9.0.192.in-addr.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "9.0.192.in-addr.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 9.0.192.origin.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "9.0.192.origin.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp 9.tel.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "9.tel.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp AS4242420001.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "AS4242420001.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "as4242420001.asn.example.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 63
+        },
+        "Txt": [
+          "4242420001 | ZZ | DN42 | 1970-01-01 | Test \\\"quoted\\\" __ network"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp AS9.asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "AS9.asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp a.1.0.0.0.0.0.0.d.f.ip6.arpa. PTR": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "a.1.0.0.0.0.0.0.d.f.ip6.arpa.",
+        "Qtype": 12,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "1.0.0.0.0.0.0.d.f.ip6.arpa.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 22
+        },
+        "Ns": "ns.nested.child.dn42."
+      }
+    ],
+    "Extra": null
+  },
+  "udp as4242420001.asn.example. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "as4242420001.asn.example.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp asn.example. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "asn.example.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "asn.example.",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 3600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp child.dn42. DS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "child.dn42.",
+        "Qtype": 43,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 43,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 36
+        },
+        "KeyTag": 12345,
+        "Algorithm": 13,
+        "DigestType": 2,
+        "Digest": "abababababababababababababababababababababababababababababababab"
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp child.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "child.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  },
+  "udp dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp missing.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 3,
+    "Question": [
+      {
+        "Name": "missing.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp nested.child.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "nested.child.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  },
+  "udp ns.child.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "ns.child.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  },
+  "udp ns.shared.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "ns.shared.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "ns.shared.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.3"
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp shared.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "shared.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp static.dn42. TXT": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "static.dn42.",
+        "Qtype": 16,
+        "Qclass": 1
+      }
+    ],
+    "Answer": [
+      {
+        "Hdr": {
+          "Name": "static.dn42.",
+          "Rrtype": 16,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 7
+        },
+        "Txt": [
+          "static"
+        ]
+      }
+    ],
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 12
+        },
+        "Ns": "ns.example."
+      }
+    ],
+    "Extra": null
+  },
+  "udp unsigned.dn42. DS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": true,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "unsigned.dn42.",
+        "Qtype": 43,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": ".",
+          "Rrtype": 6,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 52
+        },
+        "Ns": "ns.example.",
+        "Mbox": "hostmaster.example.",
+        "Serial": 2026010101,
+        "Refresh": 14400,
+        "Retry": 3600,
+        "Expire": 1209600,
+        "Minttl": 7200
+      }
+    ],
+    "Extra": null
+  },
+  "udp unsigned.dn42. NS": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "unsigned.dn42.",
+        "Qtype": 2,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "unsigned.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 18
+        },
+        "Ns": "ns.unsigned.dn42."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.unsigned.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.4"
+      }
+    ]
+  },
+  "udp www.child.dn42. A": {
+    "Id": 0,
+    "Response": true,
+    "Opcode": 0,
+    "Authoritative": false,
+    "Truncated": false,
+    "RecursionDesired": true,
+    "RecursionAvailable": false,
+    "Zero": false,
+    "AuthenticatedData": false,
+    "CheckingDisabled": false,
+    "Rcode": 0,
+    "Question": [
+      {
+        "Name": "www.child.dn42.",
+        "Qtype": 1,
+        "Qclass": 1
+      }
+    ],
+    "Answer": null,
+    "Ns": [
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 15
+        },
+        "Ns": "ns.child.dn42."
+      },
+      {
+        "Hdr": {
+          "Name": "child.dn42.",
+          "Rrtype": 2,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 21
+        },
+        "Ns": "ns.external.example."
+      }
+    ],
+    "Extra": [
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 1,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 4
+        },
+        "A": "172.20.0.1"
+      },
+      {
+        "Hdr": {
+          "Name": "ns.child.dn42.",
+          "Rrtype": 28,
+          "Class": 1,
+          "Ttl": 600,
+          "Rdlength": 16
+        },
+        "AAAA": "fd00::1"
+      }
+    ]
+  }
+}

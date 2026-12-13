@@ -1,0 +1,2 @@
+domain:             nested.child.dn42
+nserver:            ns.nested.child.dn42 172.20.0.2

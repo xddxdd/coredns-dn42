@@ -1,0 +1,4 @@
+domain:             other.dn42
+nserver:            ns.shared.dn42 172.20.0.3
+nserver:            1.0.20.172.ipv4.registry-sync.dn42
+nserver:            1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.d.f.ipv6.registry-sync.dn42

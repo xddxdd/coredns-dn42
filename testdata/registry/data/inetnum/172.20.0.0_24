@@ -1,0 +1,2 @@
+cidr:               172.20.0.0/24
+nserver:            ns.child.dn42

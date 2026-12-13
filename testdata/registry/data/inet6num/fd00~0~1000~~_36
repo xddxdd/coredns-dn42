@@ -1,0 +1,2 @@
+cidr:               fd00:0:1000::/36
+nserver:            ns.nested.child.dn42

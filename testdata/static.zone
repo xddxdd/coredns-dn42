@@ -1,0 +1,6 @@
+$ORIGIN .
+$TTL 600
+@ IN SOA ns.example. hostmaster.example. 1 14400 3600 1209600 600
+@ IN NS ns.example.
+ns.example. IN A 192.0.2.1
+static.dn42. IN TXT "static"

@@ -1,0 +1,2 @@
+cidr:               172.20.0.128/25
+nserver:            ns.nested.child.dn42
